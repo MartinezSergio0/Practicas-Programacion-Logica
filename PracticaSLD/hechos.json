@@ -1,0 +1,69 @@
+{
+    "gastos": {
+        "fijos": {
+            "renta": "alta",
+            "electricidad": "alta",
+            "telefono/internet": "media",
+            "agua": "alta"
+        },
+        "variables": {
+            "transporte": "media",
+            "ropa": "baja",
+            "entretenimiento": "baja",
+            "comida": "alta"
+        }
+    },
+    "personas": {
+        "Juan": {
+            "ingresos": 22700,
+            "gastos": {
+                "fijos": [
+                    {"renta": 7500},
+                    {"electricidad": 1200},
+                    {"telefono/internet": 800},
+                    {"agua": 600}
+                ],
+                "variables": [
+                    {"transporte": 1500},
+                    {"ropa": 700},
+                    {"entretenimiento": 900},
+                    {"comida": 3000}
+                ]
+            }
+        },
+        "Ana": {
+            "ingresos": 15000,
+            "gastos": {
+                "fijos": [
+                    {"renta": 7000},
+                    {"electricidad": 1000},
+                    {"telefono/internet": 600},
+                    {"agua": 500}
+                ],
+                "variables": [
+                    {"transporte": 1200},
+                    {"ropa": 900},
+                    {"entretenimiento": 1500},
+                    {"comida": 2500}
+                ]
+            }
+        },
+        "Carlos": {
+            "ingresos": 25000,
+            "gastos": {
+                "fijos": [
+                    {"renta": 4500},
+                    {"electricidad": 1000},
+                    {"telefono/internet": 800},
+                    {"agua": 500}
+                ],
+                "variables": [
+                    {"transporte": 1200},
+                    {"ropa": 800},
+                    {"entretenimiento": 900},
+                    {"comida": 2500}
+                ]
+            }
+        }
+    }
+}
